@@ -14,6 +14,7 @@
 
 #### 1. 了解播放器的状态
 继承JzvdStd之后，可以通过父类的mCurrentState，取得当前的播放状态。
+* CURRENT_STATE_IDLE 未知状态，指控件被new出来之后什么都没做
 * CURRENT_STATE_NORMAL 普通状态
 * CURRENT_STATE_PREPARING 视频准备状态
 * CURRENT_STATE_PREPARING_CHANGING_URL 播放中切换url的准备状态
