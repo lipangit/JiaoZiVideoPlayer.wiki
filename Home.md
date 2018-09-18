@@ -1,7 +1,6 @@
-JiaoZiVideoPlayer is a video playback framework that be easily integrated into an application using a few lines of code and provides an open interface to meet the different needs of different developers.
+节操视频播放器是高度自定义的安卓视频播放器，让大家快速集成视频播放功能。
 
-Please refer to the sidebar on the right for Quick Start, Documentation and other details.
 
-## Rewards and consulting
+## 支持和赞助
 
 ![Reward](https://user-images.githubusercontent.com/2038071/29978804-45c321ba-8f75-11e7-9040-776d3b6dca1f.jpg)
