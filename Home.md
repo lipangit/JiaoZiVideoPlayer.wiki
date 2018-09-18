@@ -11,7 +11,7 @@
 首先要继承JzvdStd!首先要继承JzvdStd!首先要继承JzvdStd
 `不要`给JzvdStd设置Listener(如myJzvdStd.setStartListener(Listener))
 
-##### 1. 了解播放器的状态
+#### 1. 了解播放器的状态
 继承JzvdStd之后，可以通过父类的mCurrentState，取得当前的播放状态。
 * CURRENT_STATE_NORMAL 普通状态
 * CURRENT_STATE_PREPARING 视频准备状态
@@ -20,10 +20,26 @@
 * CURRENT_STATE_PAUSE 暂停状态
 * CURRENT_STATE_AUTO_COMPLETE 自动播放完成状态
 * CURRENT_STATE_ERROR 错误状态
+复写进入播放状态的函数，取得播放状态的回调
+* onStateNormal 进入普通状态，通常指setUp之后
+* onStatePreparing 进入准备中状态，就是loading状态
+* onStatePlaying 进入播放状态
+* onStatePause 进入暂停状态
+* onStateError 进入错误状态
+* onStateAutoComplete 进入自动播放完成状态
 
-##### 2. 了解当前屏幕类型
+#### 2. 了解当前屏幕类型
+全屏、小窗、非全屏分别是不同的实例，在继承JzvdStd后，通过mCurrentScreen变量，取得当前屏幕类型
+* SCREEN_WINDOW_NORMAL 普通窗口（进入全屏之前的）
+* SCREEN_WINDOW_LIST  列表窗口（进入全屏之前）
+* SCREEN_WINDOW_FULLSCREEN 全屏
+* SCREEN_WINDOW_TINY 小窗
 
-##### 3. 事件
+#### 3. 事件
+* 复写onProgress函数，取得每次播放器设置底部seekBar的进度回调
+* 调用changeUrl函数，切换url
+* 复写onClick函数，取得各种按钮的点击事件
+* 复写onTouch函数，取得全屏之后的手势操作
 
 ### 支持
 
