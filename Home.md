@@ -21,6 +21,7 @@
 * CURRENT_STATE_PAUSE 暂停状态
 * CURRENT_STATE_AUTO_COMPLETE 自动播放完成状态
 * CURRENT_STATE_ERROR 错误状态
+
 复写进入播放状态的函数，取得播放状态的回调
 * onStateNormal 进入普通状态，通常指setUp之后
 * onStatePreparing 进入准备中状态，就是loading状态
