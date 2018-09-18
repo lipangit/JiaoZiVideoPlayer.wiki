@@ -8,9 +8,18 @@
 
 #### 自定义JZVD
 工作中的需求多种多样，不可能demo中都包含，我们可以通过继承jzvdStd，来实现`任何`我们想要的Ui和功能。
+首先要继承JzvdStd!首先要继承JzvdStd!首先要继承JzvdStd
+`不要`给JzvdStd设置Listener(如myJzvdStd.setStartListener(Listener))
 
 1. 了解播放器的状态
-
+继承JzvdStd之后，可以通过父类的mCurrentState，取得当前的播放状态。
+·CURRENT_STATE_NORMAL 普通状态
+·CURRENT_STATE_PREPARING 视频准备状态
+·CURRENT_STATE_PREPARING_CHANGING_URL 播放中切换url的准备状态
+·CURRENT_STATE_PLAYING 播放中状态
+·CURRENT_STATE_PAUSE 暂停状态
+CURRENT_STATE_AUTO_COMPLETE 自动播放完成状态
+CURRENT_STATE_ERROR 错误状态
 
 2. 了解当前屏幕类型
 
