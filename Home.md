@@ -8,6 +8,7 @@
 
 ### 自定义JZVD
 工作中的需求多种多样，不可能demo中都包含，我们可以通过继承jzvdStd，来实现`任何`我们想要的Ui和功能。
+
 首先要继承JzvdStd!首先要继承JzvdStd!首先要继承JzvdStd
 `不要`给JzvdStd设置Listener(如myJzvdStd.setStartListener(Listener))
 
