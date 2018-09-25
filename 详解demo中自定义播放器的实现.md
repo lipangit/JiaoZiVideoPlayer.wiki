@@ -1,6 +1,8 @@
 ApiActivity -> SmallChangeUi 中有如下已经实现的自定义播放器的例子
 
-* 饺子想呼吸
+为什么这个页面叫SmallChangeUi，因为我们把继承JzvdStd的叫做SmallChange，它已经完全复制了头条的UI，在此基础上的修改叫SmallChange。BigChange是继承Jzvd完全重新做UI，Jzvd中不包含任何UI的内容，只包含
+
+* [饺子想呼吸](https://github.com/lipangit/JiaoZiVideoPlayer/wiki/%E9%A5%BA%E5%AD%90%E6%83%B3%E5%91%BC%E5%90%B8)
 > 功能:全屏的时候显示分享按钮
 
 * 饺子想摇头
