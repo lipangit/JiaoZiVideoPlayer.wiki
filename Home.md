@@ -44,6 +44,8 @@
 * 复写onClick函数，取得各种按钮的点击事件
 * 复写onTouch函数，取得全屏之后的手势操作
 
-### 三. 支持
+### 三. [详解demo中自定义播放器的实现](https://github.com/lipangit/JiaoZiVideoPlayer/wiki/%E8%AF%A6%E8%A7%A3demo%E4%B8%AD%E8%87%AA%E5%AE%9A%E4%B9%89%E6%92%AD%E6%94%BE%E5%99%A8%E7%9A%84%E5%AE%9E%E7%8E%B0)
+
+### 四. 支持
 
 ![Reward](https://user-images.githubusercontent.com/2038071/29978804-45c321ba-8f75-11e7-9040-776d3b6dca1f.jpg)
