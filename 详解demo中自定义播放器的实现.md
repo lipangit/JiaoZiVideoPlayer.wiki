@@ -5,7 +5,7 @@ ApiActivity -> SmallChangeUi 中有如下已经实现的自定义播放器的例
 * [饺子想呼吸](https://github.com/lipangit/JiaoZiVideoPlayer/wiki/%E9%A5%BA%E5%AD%90%E6%83%B3%E5%91%BC%E5%90%B8)
 > 功能:全屏的时候显示分享按钮
 
-* 饺子想摇头
+* [饺子想摇头](https://github.com/lipangit/JiaoZiVideoPlayer/wiki/%E9%A5%BA%E5%AD%90%E6%83%B3%E6%91%87%E5%A4%B4)
 > 功能:全屏时候显示标题，非全屏看不见标题
 
 * 饺子想旅行
